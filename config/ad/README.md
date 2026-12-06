@@ -47,8 +47,6 @@ All the scripts listed below were performed in order. All these scripts are to b
 
 *   [**`set-auditing-rules.ps1`**](https://github.com/EKuszynski04/ad-security-lab/config/ad/set-auditing-rules.ps1) – Enables auditing on the file system locally on the File Server whilst also adding auditing rules for file folders.
 
----
-
 ## Prerequisites
 
 1.  **Run as Administrator:** All scripts must be run locally with elevated permissions on the Domain Controller.
