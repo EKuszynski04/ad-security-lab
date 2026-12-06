@@ -32,8 +32,8 @@ I have documented the entire lifecycle and every step of this project. All the d
 *   📄 [**Project Scenario**](docs/Scenario-Design/scenario/Windows%20AD%20Project%20Scenario.pdf) - The problem, scope and success criteria.
 *   📄 [**Active Directory Design Decisions**](docs/Scenario-Design/design-decisions/AD%20Design%20Decisions%20Document.pdf) - Each decision for the Domain Model, OU Structure, Admin Tiering, LAPS and GPO strategy design.
 *   📄 [**SIEM Design**](docs/Scenario-Design/SIEM-design/SIEM%20Design%20Document.pdf) - The logging strategy, retention policy and alerting philosophy for Wazuh.
-*   📄 [**PowerShell Scripts**](docs/environment/PowerShell/SIEM-design/PowerShell%20Scripts.pdf) - A document highlighting each PowerShell scripts used as well as their purposes.
-*   📄 [**Build vs Design**](docs/environment/SIEM-design/Build%20vs%20Design.pdf) - A intermediate document used to comapre current implementation vs design.
+*   📄 [**PowerShell Scripts**](docs/environment/PowerShell/PowerShell%20Scripts.pdf) - A document highlighting each PowerShell scripts used as well as their purposes.
+*   📄 [**Build vs Design**](docs/environment/Build%20vs%20Design.pdf) - A intermediate document used to comapre current implementation vs design.
 
 
 ## 🚀 Project Management 🚀
@@ -46,25 +46,23 @@ This project has a 12-week real life time deadline of 23/01/2027. Jira is used f
 
 All the screenshots taken of the environment so far.
 
-[Active Directory and Users](https://github.com/EKuszynski04/ad-security-lab/screenshots/Active%20Directory%20and%20Users%20Screenshots)
+[View Active Directory and Users Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/Active%20Directory%20and%20Users%20Screenshots)
 
-![Active Directory and Users and Computers Screenshot](screenshots/Active%20Directory%20and%20Users%20Screenshots/ADUC%20OU%20Structure.png)
+![Active Directory and Users and Computers Screenshot teaser](screenshots/Active%20Directory%20and%20Users%20Screenshots/ADUC%20OU%20Structure.png)
 
-[File Server](https://github.com/EKuszynski04/ad-security-lab/screenshots/File%20Server%20Screenshots)
+[View File Server Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/File%20Server%20Screenshots)
 
-![File Server Screenshot](screenshots/File%20Server%20Screenshots/File%20server%20file%20directory.png)
+![File Server Screenshot teaser](screenshots/File%20Server%20Screenshots/File%20server%20file%20directory.png)
 
-[Group Policy](https://github.com/EKuszynski04/ad-security-lab/screenshots/Group%20%20Policy%20Screenshots)
+[View Group Policy Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/File%20Server%20Screenshots)
 
-![Group Policy Screenshot](screenshots/Group%20%20Policy%20Screenshots/File%20Auditing%20on%20Baseline%20Policy.png)
+![Group Policy Screenshot teaser](screenshots/Group%20%20Policy%20Screenshots/File%20Auditing%20on%20Baseline%20Policy.png)
 
-[SIEM](https://github.com/EKuszynski04/ad-security-lab/screenshots/SIEM%20screenshots)
+[View SIEM Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/SIEM%20screenshots)
 
-![SIEM Screenshot](screenshots/SIEM%20screenshots/2026-11-23%20All%20agents%20active.png)
+![SIEM Screenshot teaser](screenshots/SIEM%20screenshots/2026-11-23%20All%20agents%20active.png)
 
-[JIRA](https://github.com/EKuszynski04/ad-security-lab/screenshots/jira)
-
-
+[View JIRA Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/jira)
 
 
 ## 🛠️ Technology Stack 🛠️
