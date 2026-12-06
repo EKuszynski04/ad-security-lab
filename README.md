@@ -54,7 +54,7 @@ All the screenshots taken of the environment so far.
 
 ![File Server Screenshot teaser](screenshots/File%20Server%20Screenshots/File%20server%20file%20directory.png)
 
-[View Group Policy Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/File%20Server%20Screenshots)
+[View Group Policy Screenshots](https://github.com/EKuszynski04/ad-security-lab/tree/main/screenshots/Group%20%20Policy%20Screenshots)
 
 ![Group Policy Screenshot teaser](screenshots/Group%20%20Policy%20Screenshots/File%20Auditing%20on%20Baseline%20Policy.png)
 
